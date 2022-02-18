@@ -1,4 +1,4 @@
-The functionality can be built and executed on the desktop. All you need is a C++ development environment installed on your desktop computer. You build the code of the __time-to-text__ example with the following instructions starting from the Arduino libraries folder:
+The functionality can be built and executed on the desktop. All you need is a C++ development environment installed on your desktop computer. E.g the code of the __time-to-text__ example is built with the following instructions starting from the Arduino libraries folder:
 
 ```
 cd arduino-simple-tts
