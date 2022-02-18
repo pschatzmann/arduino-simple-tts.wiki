@@ -11,3 +11,4 @@ Then you can execute it with
 ```
 ./examples/time-to-text/time-to-text
 ```
+Which will print ITS NOON 
