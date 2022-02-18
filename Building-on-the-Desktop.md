@@ -1,0 +1,13 @@
+The functionality can be built and executed on the desktop. All you need is a C++ development environment available on your desktop computer. You build the code of the time-to-text example with the following instructions starting from the Arduino libraries folder:
+
+```
+cd arduino-simple-tts
+mkdir build
+cd build
+cmake ..
+make time-to-text
+```
+Then you can execute it with
+```
+./examples/time-to-text/time-to-text
+```
