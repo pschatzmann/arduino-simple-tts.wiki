@@ -1,2 +1,3 @@
 - [Generation of MP3 Audio Header Files](https://github.com/pschatzmann/arduino-simple-tts/wiki/Generation-of-MP3-Audio-Header-Files)
 - [Using a Webservice to Generate WAV Audio Files](https://github.com/pschatzmann/arduino-simple-tts/wiki/Using-a-Webservice-to-Generate-WAV-Audio-Files)
+- [Building a Sketch on the Desktop](https://github.com/pschatzmann/arduino-simple-tts/wiki/Building-a-Sketch-on-the-Desktop)
