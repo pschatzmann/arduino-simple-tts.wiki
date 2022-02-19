@@ -1,0 +1,6 @@
+You can also store the audio samples on a SD drive. This has the advantage that you do not waste any program memory.
+All you have to do is to load the files into a subdirectory (e.g. "/tts") of the SD drive and adapt the __Dictionary class that is used in your sketch__:
+
+```
+AudioDictionarySD dictionary("/tts","mp3");
+```
