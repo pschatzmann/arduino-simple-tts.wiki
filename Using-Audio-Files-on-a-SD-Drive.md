@@ -4,6 +4,6 @@ All you have to do is to load the files into a subdirectory (e.g. "/tts") of the
 ```
 #include "AudioDictionarySD.h"
 
-AudioDictionarySD dictionary("/tts","mp3");
+AudioDictionarySD dictionary("/tts","mp3", PIN_CS);
 ```
-This indicates that the audio files are stored in the tts directory and have the extension mp3.
+This indicates that the audio files are stored in the tts directory and have the extension mp3. The SD drive is accessed with the PIN_CS chip select pin. By default we use the [SdFat library](https://github.com/greiman/SdFat). If you add a #define USE_SD before the include "AudioDictionarySD.h", the __SD library__ is used instead.
