@@ -4,3 +4,4 @@ All you have to do is to load the files into a subdirectory (e.g. "/tts") of the
 ```
 AudioDictionarySD dictionary("/tts","mp3");
 ```
+This indicates that the audio files are stored in the tts directory and have the extension mp3.
