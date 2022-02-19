@@ -4,3 +4,5 @@ Then I used xxd to generate a .h file from an mp3 recording:
 xxd -i mp3file.mp3 header-file.h
 ```
 The header files are then made available with the logic that can be found in [AudioDictionary.h](https://github.com/pschatzmann/arduino-simple-tts/blob/main/src/AudioDictionary.h)
+
+You can prepare the audio data easily with the help of the CSV file. Details can be found in the [tools directory](https://github.com/pschatzmann/arduino-simple-tts/blob/main/tools/CreateAudio.ipynb)
