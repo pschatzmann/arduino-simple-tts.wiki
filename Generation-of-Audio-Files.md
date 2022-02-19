@@ -1,8 +1,8 @@
-I used the TTS functionality of google translate to generate the mp3 files
-Then I used xxd to generate a .h file from an mp3 recording:
+I used the TTS functionality of google translate to generate the mp3 files.
+Then I executed xxd to generate a .h file from an mp3 recording with:
 ```
 xxd -i mp3file.mp3 header-file.h
 ```
 The header files are then made available with the logic that can be found in [AudioDictionary.h](https://github.com/pschatzmann/arduino-simple-tts/blob/main/src/AudioDictionary.h)
 
-You can prepare your own audio data easily with the help of the CSV file. Details can be found in the [tools directory](https://github.com/pschatzmann/arduino-simple-tts/blob/main/tools/README.ipynb)
+You can prepare __your own audio data__ easily with the help of the CSV file. Details can be found in the [tools directory](https://github.com/pschatzmann/arduino-simple-tts/blob/main/tools/README.ipynb)
