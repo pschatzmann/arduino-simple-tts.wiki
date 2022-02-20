@@ -18,5 +18,8 @@ THREE, three
 FOUR, four
 FIVE, five
 SIX, six
+@menu1, Hallo this is the main menu
 ...
 ```
+The first field is used to identify the audio information and to generate the file name. This value is passed to the audio generation class. The second field is used as input to generate the audio file.
+Usually both values are the same. However you could decide to record some long text under a short name. In this case we recommend to start the name with a @ character. 
