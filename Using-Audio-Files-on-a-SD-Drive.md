@@ -12,5 +12,7 @@ For the example sketches I used an AI Thinker Audiokit:
 ![SD](https://pschatzmann.github.io/arduino-audio-tools/resources/audio-toolkit.png)
 
 You can also simply use a SD module:
+
 ![SD](https://www.pschatzmann.ch/wp-content/uploads/2021/04/sd-module.jpeg)
+
 
