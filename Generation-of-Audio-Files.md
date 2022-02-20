@@ -5,7 +5,11 @@ xxd -i mp3file.mp3 header-file.h
 ```
 The header files are then made available with the logic that can be found in [AudioDictionary.h](https://github.com/pschatzmann/arduino-simple-tts/blob/main/src/AudioDictionary.h)
 
+### Tools
+
 You can prepare __your own audio data__ easily with the help of a CSV file. Details can be found in the [Jupyter Notebook](https://github.com/pschatzmann/arduino-simple-tts/blob/main/tools/README.ipynb) in the tools directory.
+
+### CSV File Format
 
 The CSV file has the following format:
 
