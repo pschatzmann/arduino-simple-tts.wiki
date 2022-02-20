@@ -25,6 +25,6 @@ six, six
 @menu1, Hallo this is the main menu
 ...
 ```
-The first field is used to identify the audio information and to generate the file name and is __case insensitive__. This value is passed as key to the audio generation class. Please note that you should only use a short name w/o special characters! 
+The first field is used to identify the audio information and to generate the file name and is __case insensitive__. This value is passed as key to the audio generation class. Please note that you should only use a short name w/o special characters because this will be used as file name on a SD drive! 
 The second field is used as input to generate the audio file.
 Usually both values are the same. However you could decide to record some long text under a short name. In this case we recommend to start the name with a @ character. 
