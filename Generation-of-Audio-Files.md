@@ -15,7 +15,7 @@ The CSV file has the following format:
 
 ```
 Name, Text
-ZERO, zero
+zero, zero
 one, one
 two, two
 three, three
