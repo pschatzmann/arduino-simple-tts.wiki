@@ -13,7 +13,7 @@ Then you can execute it with
 ```
 Which will print ITS NOON 
 
-Supported Targets:
+### Supported Targets
 
 - number-to-text
 - time-to-text
