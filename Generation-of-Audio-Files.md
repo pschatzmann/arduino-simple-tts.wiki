@@ -16,12 +16,12 @@ The CSV file has the following format:
 ```
 Name, Text
 ZERO, zero
-ONE, one
-TWO, two
-THREE, three
-FOUR, four
-FIVE, five
-SIX, six
+one, one
+two, two
+three, three
+four, four
+five, five
+six, six
 @menu1, Hallo this is the main menu
 ...
 ```
