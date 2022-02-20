@@ -8,7 +8,7 @@ AudioDictionarySD dictionary("/tts","mp3", PIN_CS);
 ```
 This indicates that the audio files are stored in the tts directory and have the extension mp3. The SD drive is accessed with the PIN_CS chip select pin. By default we use the [SdFat library](https://github.com/greiman/SdFat). If you add a #define USE_SD before the include "AudioDictionarySD.h", the __SD library__ is used instead.
 
-For the testing I mainly used an AI Thinker Audiokit:
+For the example sketches I used an AI Thinker Audiokit:
 ![SD](https://pschatzmann.github.io/arduino-audio-tools/resources/audio-toolkit.png)
 
 You can also simply use a SD module:
