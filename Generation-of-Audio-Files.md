@@ -11,7 +11,7 @@ You can prepare __your own audio data__ easily with the help of a CSV file. Deta
 
 ### CSV File Format
 
-The CSV file has the following format:
+The input CSV file has the following format:
 
 ```
 Name, Text
