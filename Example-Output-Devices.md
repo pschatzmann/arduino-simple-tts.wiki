@@ -1,0 +1,11 @@
+## AI Thinker AudioKit
+To keep things simple I am usually using the AudioKit to test. No needs to wire up anything...just deploy the sketch and run.
+<img src="https://pschatzmann.github.io/arduino-audio-tools/resources/audio-toolkit.png" alt="Audio Kit" />
+
+## Audio with PWM
+We use the PWMAudioStream as audio sink. Here as well there are minimum hardware requirements: Just use the processor and use some earphones or piezo electric elements:
+
+![Earphones](https://pschatzmann.github.io/arduino-audio-tools/resources/earphones.jpg)
+![Piezo Element](https://pschatzmann.github.io/arduino-audio-tools/resources/piezo.jpeg)
+
+The quality will be quite bad however...
