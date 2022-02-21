@@ -17,5 +17,7 @@ Which will print ITS NOON
 
 - number-to-text
 - time-to-text
+- unit-to-text
 - time-to-speech
 - number-to-speech
+- unit-to-speech
