@@ -34,7 +34,7 @@ The logic is based on 4 different array which contain the basic information:
   - "km", "m"
   - "lt", "ml"
 
-- decimal_info
+- decimal_info: Units might have different decimals. The decimal system is based on 3. But currencies have usually 2.
   - "usd", 2
   - (default), 3
 
