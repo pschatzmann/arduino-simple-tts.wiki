@@ -8,4 +8,4 @@ We use the __PWMAudioStream__ as audio sink. Here as well there are minimum hard
 ![Earphones](https://pschatzmann.github.io/arduino-audio-tools/resources/earphones.jpg)
 ![Piezo Element](https://pschatzmann.github.io/arduino-audio-tools/resources/piezo.jpeg)
 
-The quality will be quite bad however...
+The quality will be quite bad but hey, isn't it cool to have the rp2040 talking with just a few lines of code!
