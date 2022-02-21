@@ -25,3 +25,18 @@ The logic is based on 4 different array which contain the basic information:
   - "cm", "centi", "m"
   - "mm", "milli", "m"
   - "usd", "u.s.", "$"
+
+- unit3: split unit before and after the decimal point: 1.20 USD is 1 Dollar and 20 Cents
+  - "usd", "¢"
+  - "gr", "mg"
+  - "kg", "gr"
+  - "m", "mm"
+  - "km", "m"
+  - "lt", "ml"
+
+
+Please feel free to submit some pull request if you think some critical unit is missing!
+
+
+
+
