@@ -1,4 +1,4 @@
-I added some simple logic to handle units of measures in the NumberUnitToText class.
+I added some simple logic to handle units of measures in the [NumberUnitToText](https://github.com/pschatzmann/arduino-simple-tts/blob/main/src/NumberUnitToText.h) class.
 The logic is based on 4 different array which contain the basic information:
 - __unit_1__ is used to handle units that can have a singular and plural: e.g. one dollar but it is two dollars
 
