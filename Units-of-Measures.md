@@ -38,6 +38,11 @@ The logic is based on 4 different array which contain the basic information:
   - "usd", 2
   - (default), 3
 
+This is used e.g. 
+- for USD 0.2: This gives 0.20 which gives 20 cents.
+- for kg  0.2: This gives 0.200 which gives 200 grams. 
+
+
 Please feel free to submit some pull request if you think some critical unit is missing!
 
 
