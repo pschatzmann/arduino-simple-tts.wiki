@@ -8,8 +8,8 @@ If we want control the volume, so we can wrap it in a VolumeStream
 ```
 VolumeStream volume(i2s); // volume support
 ```
-
-We can wrap this further if we want to apply some additional Filters
+The mp3 recordings have usually some silence in the beginning or at the end. We can try to remove this with the help of a filter.
+So we can wrap further to apply some additional filters:
 
 ```
 SilenceRemovalConverter<int16_t> silence(8,2); // suppress silence
