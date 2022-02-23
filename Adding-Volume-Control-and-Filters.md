@@ -24,7 +24,7 @@ NumberUnitToText utt;
 TextToSpeech tts(utt, out, mp3, dictionary);
 ```
 
-This implements the following Chain
+This implements the following output chain
 ```
    mp3 (output) ->  ConvertedStream with SilenceRemovalConverter -> VolumeStream -> I2S
 ```
