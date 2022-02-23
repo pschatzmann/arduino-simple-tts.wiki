@@ -29,6 +29,7 @@ To summarize this implements the following output chain
    mp3 (output) ->  ConvertedStream with SilenceRemovalConverter -> VolumeStream -> I2S
 ```
 
+The full [source code can be found in the examples](https://github.com/pschatzmann/arduino-simple-tts/blob/main/examples/audio-i2s-nosilence/audio-i2s-nosilence.ino)
 
 
 
