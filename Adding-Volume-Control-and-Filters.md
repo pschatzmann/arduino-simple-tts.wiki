@@ -3,7 +3,7 @@ In the following example we use I2S as final output
 ```
 I2SStream i2s;
 ```
-If we want to support volume control we can wrap it in a VolumeStream
+If we want control the volume, so we can wrap it in a VolumeStream
 
 ```
 VolumeStream volume(i2s); // volume support
