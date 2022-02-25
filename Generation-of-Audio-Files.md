@@ -43,5 +43,6 @@ AudioDictionaryEntry MyAudioDictionaryValues[] = {
 
 };
 ```
+AudioDictionary dictionary(MyAudioDictionaryValues);
 
 
