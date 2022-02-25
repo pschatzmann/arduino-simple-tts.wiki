@@ -31,7 +31,8 @@ Usually both values are the same. However you could decide to record some long t
 
 ### Using the Generated Files
 
-The generated mp3 files can be used directly with the AudioDictionarySD. In order to provide them as parameter to a AudioDictionary you just need to prepare your own array with all relevant data:
+The generated mp3 files can be used directly with the __AudioDictionarySD__. 
+In order to provide them as parameter to a AudioDictionary you just need to prepare your own array with all relevant data:
 
 ```
 AudioDictionaryEntry MyAudioDictionaryValues[] = {
