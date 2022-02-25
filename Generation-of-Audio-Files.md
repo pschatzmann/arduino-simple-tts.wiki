@@ -35,6 +35,9 @@ The generated mp3 files can be used directly with the __AudioDictionarySD__.
 In order to provide them as parameter to a __AudioDictionary__ (which uses audio data from PROGMEM) you just need to prepare your own array with all relevant data:
 
 ```
+#include "and.h"
+#include "billion.h"
+
 AudioDictionaryEntry MyAudioDictionaryValues[] = {
     {"AND", new MemoryStream(and_mp3, and_mp3_len)},
     {"BILLION", new MemoryStream(billion_mp3, billion_mp3_len)},
