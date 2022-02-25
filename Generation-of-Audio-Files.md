@@ -1,4 +1,4 @@
-I used the TTS functionality of google translate to generate the mp3 files.
+Initially I used the TTS functionality of google translate to generate the mp3 files.
 Then I executed xxd to generate a .h file from an mp3 recording with:
 ```
 xxd -i mp3file.mp3 header-file.h
