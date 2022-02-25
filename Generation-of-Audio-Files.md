@@ -28,3 +28,20 @@ six, six
 The first field is used to identify the audio information and to generate the file name and is __case insensitive__. This value is passed as key to the audio generation class. Please note that you should only use a short name w/o special characters because this will be used as file name on a SD drive! 
 The second field is used as input to generate the audio file.
 Usually both values are the same. However you could decide to record some long text under a short name. In this case we recommend to start the name with a @ character. 
+
+### Using the Generated Files
+
+The generated mp3 files can be used directly with the AudioDictionarySD. In order to use them as parameter to a AudioDictionary you just need to prepare an array with all relevant data:
+
+```
+AudioDictionaryEntry MyAudioDictionaryValues[] = {
+    {"AND", new MemoryStream(and_mp3, and_mp3_len)},
+    {"BILLION", new MemoryStream(billion_mp3, billion_mp3_len)},
+
+    // must end with nullptr to mark end
+    {nullptr, nullptr}
+
+};
+```
+
+
