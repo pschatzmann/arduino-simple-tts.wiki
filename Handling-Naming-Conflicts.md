@@ -13,7 +13,7 @@ If you name your file with a custom prefix e.g. mymillion_mp3 you can also avoid
 
 ## Using C++ Namespaces
 
-You can put your own audio constants into your own namespace:
+You can put your audio constants into your own namespace:
 
 ```
 namespace my_namespace {
