@@ -2,7 +2,7 @@ The current implementation provides plenty of constants for the recorded audio. 
 
 ## Using NO_AUDIO_EXAMPLES
 
-If you define NO_AUDIO_EXAMPLES before including SimpleTTS the examples are excluded 
+If you define NO_AUDIO_EXAMPLES before including SimpleTTS the examples provided by the library are excluded 
 ```
 #define NO_AUDIO_EXAMPLES
 #include "SimpleTTS.h"
