@@ -12,6 +12,7 @@ If you define NO_AUDIO_EXAMPLES before including SimpleTTS the examples are excl
 If you name your file with a custom prefix e.g. mymillion_mp3
 
 ## Using C++ Namespaces
+
 You can put your own audio constants into your own namespace:
 
 namespace my_namespace {
