@@ -9,7 +9,7 @@ If you define NO_AUDIO_EXAMPLES before including SimpleTTS the examples are excl
 ```
 ## Using A Prefix for your file names
 
-If you name your file with a custom prefix e.g. mymillion_mp3
+If you name your file with a custom prefix e.g. mymillion_mp3 you can also avoid any collisions.
 
 ## Using C++ Namespaces
 
