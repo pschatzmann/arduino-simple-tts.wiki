@@ -17,7 +17,7 @@ You can put your audio constants into your own namespace:
 
 ```
 namespace my_namespace {
-  #include "all_my_includes.h"
+  #include "all_my_audio_includes.h"
 
   AudioDictionaryEntry MyExampleAudioDictionaryValues[] = {
     {"BILLION", new MemoryStream(billion_mp3, billion_mp3_len)},
