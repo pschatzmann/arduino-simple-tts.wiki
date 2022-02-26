@@ -15,6 +15,7 @@ If you name your file with a custom prefix e.g. mymillion_mp3
 
 You can put your own audio constants into your own namespace:
 
+```
 namespace my_namespace {
   #include "all_my_includes.h"
 
@@ -26,6 +27,7 @@ namespace my_namespace {
 }
 
 AudioDictionary dictionary(my_namespace::MyExampleAudioDictionaryValues);
+```
 
 
 
