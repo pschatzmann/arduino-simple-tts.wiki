@@ -7,7 +7,7 @@ The header files are then made available with the logic that can be found in [Au
 
 ### Tools
 
-You can prepare __your own audio data__ easily with the help of a CSV file. Details can be found in the [Jupyter Notebook](https://github.com/pschatzmann/arduino-simple-tts/blob/main/tools/README.ipynb) in the tools directory. Or you can use the [bash script created by Ashley Cox](https://github.com/ashleycox/MP3-Audio-Headers/blob/main/create.sh).
+You can prepare __your own audio data__ easily with the help of a CSV file. Details can be found in the [Jupyter Notebook](https://github.com/pschatzmann/arduino-simple-tts/blob/main/tools/README.ipynb) in the tools directory. Or you can use the [bash script created by Ashley Cox](https://github.com/ashleycox/MP3-Audio-Headers/).
 
 ### CSV File Format
 
