@@ -28,6 +28,7 @@ namespace my_namespace {
 
 AudioDictionary dictionary(my_namespace::MyExampleAudioDictionaryValues);
 ```
+This way you can be sure that you won't run into any naming conflicts e.g. if you add additional libraries...
 
 
 
