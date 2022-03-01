@@ -1,4 +1,4 @@
-The current implementation provides plenty of constants for the recorded audio. E.g. const unsigned char million_mp3 is representing the recording for million. If you want to record your own million_mp3 you can avoid a conflict in the following way:
+The current implementation provides plenty of constants for the recorded audio. E.g. ```const unsigned char million_mp3``` is representing the recording for million. If you want to record your own million_mp3 you can avoid a conflict in the following way:
 
 ## Using NO_AUDIO_EXAMPLES
 
