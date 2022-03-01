@@ -3,3 +3,4 @@
 - [Building a Sketch for the Desktop](https://github.com/pschatzmann/arduino-simple-tts/wiki/Building-a-Sketch-for-the-Desktop)
 - [Units of Measures](https://github.com/pschatzmann/arduino-simple-tts/wiki/Units-of-Measures)
 - [Adding Volume Control and Filters](https://github.com/pschatzmann/arduino-simple-tts/wiki/Adding-Volume-Control-and-Filters)
+- [Handling Naming Conflicts](https://github.com/pschatzmann/arduino-simple-tts/wiki/Handling-Naming-Conflicts)
